@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  height: 100vh;
+  background: radial-gradient(circle at top, #1e3a8a, #0f172a);
+  display: flex;
+  flex-direction: column;
+}
+
+.results {
+  flex: 1;
+  overflow-y: auto;
+  background-color: #222;
+  padding: 16px;
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+}
+
+.error {
+  color: #dc2626;
+  background-color: #222;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.empty {
+  text-align: center;
+  color: #3b82f6;
+  margin-top: 40px;
+}
+
+button {
+  margin-top: 16px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
